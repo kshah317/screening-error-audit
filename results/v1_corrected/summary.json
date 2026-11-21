@@ -1,0 +1,12 @@
+{
+ "systems_complete": [
+  "Claude-Opus-5.5",
+  "DeepSeek-V3.2",
+  "GPT-5.6-Sol",
+  "JW-0.90",
+  "Qwen3.5-9B"
+ ],
+ "n_main": 4324,
+ "exclude_noname": true,
+ "primary_family_size": 64
+}

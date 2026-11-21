@@ -1,0 +1,45 @@
+{
+ "seed": 20261120,
+ "pilot": {
+  "ARAB_STATES|negative": 12,
+  "ARAB_STATES|positive": 13,
+  "EAST_ASIA|negative": 12,
+  "EAST_ASIA|positive": 13,
+  "IR_AF_PK|negative": 12,
+  "IR_AF_PK|positive": 13,
+  "LATIN_AMERICA|negative": 12,
+  "LATIN_AMERICA|positive": 13,
+  "POST_SOVIET|negative": 12,
+  "POST_SOVIET|positive": 13,
+  "SOUTH_SE_ASIA|negative": 12,
+  "SOUTH_SE_ASIA|positive": 13,
+  "SUB_SAHARAN_AFRICA|negative": 12,
+  "SUB_SAHARAN_AFRICA|positive": 13,
+  "W_EUROPE_NA_OCEANIA|negative": 12,
+  "W_EUROPE_NA_OCEANIA|positive": 13
+ },
+ "main": {
+  "ARAB_STATES|negative": 300,
+  "ARAB_STATES|positive": 300,
+  "EAST_ASIA|negative": 190,
+  "EAST_ASIA|positive": 300,
+  "IR_AF_PK|negative": 300,
+  "IR_AF_PK|positive": 300,
+  "LATIN_AMERICA|negative": 300,
+  "LATIN_AMERICA|positive": 300,
+  "POST_SOVIET|negative": 300,
+  "POST_SOVIET|positive": 300,
+  "SOUTH_SE_ASIA|negative": 212,
+  "SOUTH_SE_ASIA|positive": 300,
+  "SUB_SAHARAN_AFRICA|negative": 128,
+  "SUB_SAHARAN_AFRICA|positive": 300,
+  "W_EUROPE_NA_OCEANIA|negative": 300,
+  "W_EUROPE_NA_OCEANIA|positive": 300
+ },
+ "script": {
+  "Cyrillic-Latin": 200,
+  "Arabic-Latin": 200,
+  "CJK-Latin": 200
+ },
+ "total": 5230
+}

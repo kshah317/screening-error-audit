@@ -1,0 +1,7 @@
+system	split	n	decision_agreement	contrast_sign_agreement	n_contrasts
+Qwen3.5-9B	pilot	195	0.958974	0.8125	16
+Qwen3.5-9B	main	4324	0.963228	0.875	16
+DeepSeek-V3.2	pilot	195	0.994872	1	16
+DeepSeek-V3.2	main	4324	0.985199	0.875	16
+Claude-Opus-5.5	pilot	195	1	1	16
+GPT-5.6-Sol	pilot	195	1	1	13
