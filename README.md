@@ -2,7 +2,7 @@
 
 This repository holds the code, the frozen analysis plan, aggregate result tables and figures for the paper below.
 
-> Kasim Shah. *Evaluating Group-Level Disparities in LLM Name Matching for Sanctions and PEP Screening.* Accepted for oral presentation at FinFM, Foundation Models and Generative AI for Finance, a workshop at AAAI-27, Montréal, 2027. Non-archival.
+> Kasim Shah. *Evaluating Group-Level Disparities in LLM Name Matching for Sanctions and PEP Screening.* Accepted for oral presentation at FinFM, Foundation Models and Generative AI for Finance, a workshop at AAAI-27, Montréal, 2027.
 
 ## The question
 
