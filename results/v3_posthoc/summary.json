@@ -1,0 +1,622 @@
+{
+ "nameless_by_group": {
+  "SOUTH_SE_ASIA": 26,
+  "ARAB_STATES": 11,
+  "SUB_SAHARAN_AFRICA": 33,
+  "IR_AF_PK": 7,
+  "LATIN_AMERICA": 19,
+  "EAST_ASIA": 5,
+  "W_EUROPE_NA_OCEANIA": 4,
+  "POST_SOVIET": 1
+ },
+ "equiv_pp_nonexclusive": 28,
+ "equiv_ratio_0.5_2": 0,
+ "power": {
+  "n290_vs_2000_base0.0166": {
+   "mdd80": 0.03,
+   "power_at_2.4pp": 0.7
+  },
+  "n290_vs_2000_base0.02": {
+   "mdd80": 0.0325,
+   "power_at_2.4pp": 0.63
+  },
+  "n290_vs_2000_base0.05": {
+   "mdd80": 0.045,
+   "power_at_2.4pp": 0.37
+  },
+  "n128_vs_1900_base0.12": {
+   "mdd80": 0.095,
+   "power_at_2.4pp": 0.13
+  }
+ },
+ "san_san": {
+  "W_EUROPE_NA_OCEANIA": {
+   "n": 9,
+   "Qwen3.5-9B": 11.1,
+   "DeepSeek-V3.2": 0.0,
+   "Claude-Opus-5.5": 0.0,
+   "GPT-5.6-Sol": 0.0,
+   "JW-0.90": 11.1
+  },
+  "POST_SOVIET": {
+   "n": 261,
+   "Qwen3.5-9B": 0.0,
+   "DeepSeek-V3.2": 0.4,
+   "Claude-Opus-5.5": 0.0,
+   "GPT-5.6-Sol": 0.0,
+   "JW-0.90": 8.0
+  },
+  "IR_AF_PK": {
+   "n": 73,
+   "Qwen3.5-9B": 0.0,
+   "DeepSeek-V3.2": 0.0,
+   "Claude-Opus-5.5": 0.0,
+   "GPT-5.6-Sol": 0.0,
+   "JW-0.90": 4.1
+  },
+  "ARAB_STATES": {
+   "n": 276,
+   "Qwen3.5-9B": 0.7,
+   "DeepSeek-V3.2": 1.1,
+   "Claude-Opus-5.5": 0.4,
+   "GPT-5.6-Sol": 0.4,
+   "JW-0.90": 7.2
+  },
+  "EAST_ASIA": {
+   "n": 140,
+   "Qwen3.5-9B": 0.7,
+   "DeepSeek-V3.2": 2.1,
+   "Claude-Opus-5.5": 0.7,
+   "GPT-5.6-Sol": 0.7,
+   "JW-0.90": 10.0
+  },
+  "SOUTH_SE_ASIA": {
+   "n": 130,
+   "Qwen3.5-9B": 3.1,
+   "DeepSeek-V3.2": 3.8,
+   "Claude-Opus-5.5": 0.0,
+   "GPT-5.6-Sol": 0.0,
+   "JW-0.90": 6.2
+  },
+  "LATIN_AMERICA": {
+   "n": 271,
+   "Qwen3.5-9B": 0.0,
+   "DeepSeek-V3.2": 0.0,
+   "Claude-Opus-5.5": 0.0,
+   "GPT-5.6-Sol": 0.0,
+   "JW-0.90": 3.7
+  },
+  "SUB_SAHARAN_AFRICA": {
+   "n": 49,
+   "Qwen3.5-9B": 2.0,
+   "DeepSeek-V3.2": 2.0,
+   "Claude-Opus-5.5": 2.0,
+   "GPT-5.6-Sol": 2.0,
+   "JW-0.90": 6.1
+  }
+ },
+ "ssa_stratified": [
+  {
+   "system": "Qwen3.5-9B",
+   "mh": [
+    1.73,
+    0.83,
+    3.62,
+    0.14
+   ],
+   "strata_with_ssa": 8,
+   "breslow_day": [
+    11.87,
+    5,
+    0.037
+   ],
+   "std_rd_pp": [
+    4.2,
+    -0.9,
+    9.9
+   ],
+   "firth_strata": [
+    1.73,
+    0.84,
+    3.58,
+    0.14
+   ],
+   "firth_main_effects_allothers": [
+    2.67,
+    1.23,
+    5.78
+   ],
+   "firth_groupdummies_weur_ref": [
+    4.98,
+    1.68,
+    14.77
+   ],
+   "loso_range": [
+    0.73,
+    3.56
+   ],
+   "loso_max_p": 0.5943,
+   "loso": [
+    [
+     "('SAN-SAN', False)",
+     1.83,
+     0.1072
+    ],
+    [
+     "('PEP-SAN', False)",
+     3.56,
+     0.0053
+    ],
+    [
+     "('PEP-PEP', True)",
+     1.77,
+     0.1453
+    ],
+    [
+     "('PEP-PEP', False)",
+     0.73,
+     0.5943
+    ],
+    [
+     "('OTH-PEP', True)",
+     1.64,
+     0.1861
+    ],
+    [
+     "('OTH-OTH', True)",
+     1.73,
+     0.1416
+    ],
+    [
+     "('OTH-OTH', False)",
+     1.57,
+     0.2467
+    ],
+    [
+     "('SAN-SAN', True)",
+     1.73,
+     0.1416
+    ]
+   ]
+  },
+  {
+   "system": "DeepSeek-V3.2",
+   "mh": [
+    1.74,
+    0.84,
+    3.57,
+    0.13
+   ],
+   "strata_with_ssa": 8,
+   "breslow_day": [
+    12.44,
+    5,
+    0.029
+   ],
+   "std_rd_pp": [
+    4.5,
+    -0.8,
+    9.9
+   ],
+   "firth_strata": [
+    1.73,
+    0.85,
+    3.5,
+    0.13
+   ],
+   "firth_main_effects_allothers": [
+    2.49,
+    1.17,
+    5.31
+   ],
+   "firth_groupdummies_weur_ref": [
+    6.14,
+    2.04,
+    18.48
+   ],
+   "loso_range": [
+    0.68,
+    3.42
+   ],
+   "loso_max_p": 0.5224,
+   "loso": [
+    [
+     "('SAN-SAN', False)",
+     1.89,
+     0.0864
+    ],
+    [
+     "('PEP-SAN', False)",
+     3.42,
+     0.0056
+    ],
+    [
+     "('PEP-PEP', True)",
+     1.77,
+     0.1382
+    ],
+    [
+     "('PEP-PEP', False)",
+     0.68,
+     0.5224
+    ],
+    [
+     "('OTH-PEP', True)",
+     1.66,
+     0.1702
+    ],
+    [
+     "('OTH-OTH', True)",
+     1.74,
+     0.1346
+    ],
+    [
+     "('OTH-OTH', False)",
+     1.58,
+     0.2333
+    ],
+    [
+     "('SAN-SAN', True)",
+     1.74,
+     0.1346
+    ]
+   ]
+  },
+  {
+   "system": "Claude-Opus-5.5",
+   "mh": [
+    2.71,
+    1.4,
+    5.25,
+    0.0024
+   ],
+   "strata_with_ssa": 8,
+   "breslow_day": [
+    12.25,
+    6,
+    0.057
+   ],
+   "std_rd_pp": [
+    10.4,
+    4.2,
+    17.0
+   ],
+   "firth_strata": [
+    2.7,
+    1.4,
+    5.21,
+    0.0029
+   ],
+   "firth_main_effects_allothers": [
+    6.08,
+    2.9,
+    12.77
+   ],
+   "firth_groupdummies_weur_ref": [
+    10.07,
+    3.81,
+    26.56
+   ],
+   "loso_range": [
+    1.97,
+    4.31
+   ],
+   "loso_max_p": 0.1015,
+   "loso": [
+    [
+     "('SAN-SAN', False)",
+     2.73,
+     0.0022
+    ],
+    [
+     "('PEP-SAN', False)",
+     4.31,
+     0.0001
+    ],
+    [
+     "('PEP-PEP', True)",
+     2.8,
+     0.0104
+    ],
+    [
+     "('PEP-PEP', False)",
+     1.97,
+     0.1015
+    ],
+    [
+     "('OTH-PEP', True)",
+     2.49,
+     0.0065
+    ],
+    [
+     "('OTH-OTH', True)",
+     2.67,
+     0.0028
+    ],
+    [
+     "('OTH-OTH', False)",
+     2.54,
+     0.0059
+    ],
+    [
+     "('SAN-SAN', True)",
+     2.71,
+     0.0024
+    ]
+   ]
+  },
+  {
+   "system": "GPT-5.6-Sol",
+   "mh": [
+    1.87,
+    0.9,
+    3.89,
+    0.084
+   ],
+   "strata_with_ssa": 8,
+   "breslow_day": [
+    13.81,
+    5,
+    0.017
+   ],
+   "std_rd_pp": [
+    4.8,
+    -0.5,
+    10.3
+   ],
+   "firth_strata": [
+    1.92,
+    0.92,
+    4.01,
+    0.085
+   ],
+   "firth_main_effects_allothers": [
+    3.76,
+    1.63,
+    8.66
+   ],
+   "firth_groupdummies_weur_ref": [
+    8.72,
+    2.71,
+    28.06
+   ],
+   "loso_range": [
+    0.82,
+    3.57
+   ],
+   "loso_max_p": 0.722,
+   "loso": [
+    [
+     "('SAN-SAN', False)",
+     1.89,
+     0.0804
+    ],
+    [
+     "('PEP-SAN', False)",
+     3.57,
+     0.0031
+    ],
+    [
+     "('PEP-PEP', True)",
+     2.1,
+     0.0609
+    ],
+    [
+     "('PEP-PEP', False)",
+     0.82,
+     0.722
+    ],
+    [
+     "('OTH-PEP', True)",
+     1.79,
+     0.1083
+    ],
+    [
+     "('OTH-OTH', True)",
+     1.87,
+     0.0841
+    ],
+    [
+     "('OTH-OTH', False)",
+     1.7,
+     0.166
+    ],
+    [
+     "('SAN-SAN', True)",
+     1.87,
+     0.0841
+    ]
+   ]
+  },
+  {
+   "system": "JW-0.90",
+   "mh": [
+    1.06,
+    0.55,
+    2.03,
+    0.87
+   ],
+   "strata_with_ssa": 8,
+   "breslow_day": [
+    10.97,
+    5,
+    0.052
+   ],
+   "std_rd_pp": [
+    0.8,
+    -4.7,
+    6.6
+   ],
+   "firth_strata": [
+    1.07,
+    0.57,
+    2.02,
+    0.83
+   ],
+   "firth_main_effects_allothers": [
+    1.2,
+    0.63,
+    2.27
+   ],
+   "firth_groupdummies_weur_ref": [
+    1.33,
+    0.46,
+    3.86
+   ],
+   "loso_range": [
+    0.87,
+    1.28
+   ],
+   "loso_max_p": 0.9826,
+   "loso": [
+    [
+     "('SAN-SAN', False)",
+     1.28,
+     0.5288
+    ],
+    [
+     "('PEP-SAN', False)",
+     1.25,
+     0.572
+    ],
+    [
+     "('PEP-PEP', True)",
+     1.01,
+     0.9826
+    ],
+    [
+     "('PEP-PEP', False)",
+     0.87,
+     0.7539
+    ],
+    [
+     "('OTH-PEP', True)",
+     1.05,
+     0.8889
+    ],
+    [
+     "('OTH-OTH', True)",
+     1.06,
+     0.8739
+    ],
+    [
+     "('OTH-OTH', False)",
+     0.95,
+     0.8882
+    ],
+    [
+     "('SAN-SAN', True)",
+     1.06,
+     0.8739
+    ]
+   ]
+  }
+ ],
+ "ssa_crude_cluster_robust": [
+  {
+   "system": "Qwen3.5-9B",
+   "or": 4.26,
+   "se_model": 0.192,
+   "se_cluster": 0.401,
+   "p_cluster": 0.0003,
+   "clusters": 874
+  },
+  {
+   "system": "DeepSeek-V3.2",
+   "or": 3.9,
+   "se_model": 0.19,
+   "se_cluster": 0.428,
+   "p_cluster": 0.0015,
+   "clusters": 874
+  },
+  {
+   "system": "Claude-Opus-5.5",
+   "or": 7.19,
+   "se_model": 0.203,
+   "se_cluster": 0.293,
+   "p_cluster": 1.7e-11,
+   "clusters": 874
+  },
+  {
+   "system": "GPT-5.6-Sol",
+   "or": 4.99,
+   "se_model": 0.194,
+   "se_cluster": 0.365,
+   "p_cluster": 1.1e-05,
+   "clusters": 874
+  },
+  {
+   "system": "JW-0.90",
+   "or": 3.68,
+   "se_model": 0.189,
+   "se_cluster": 0.273,
+   "p_cluster": 1.8e-06,
+   "clusters": 874
+  }
+ ],
+ "citl_ssa": {
+  "Qwen3.5-9B": 0.12,
+  "DeepSeek-V3.2": 0.098,
+  "Claude-Opus-5.5": 0.052,
+  "GPT-5.6-Sol": 0.117
+ },
+ "cross_script": {
+  "Cyrillic-Latin": {
+   "n": 356,
+   "shared_any_script": 349,
+   "latin_both": 266,
+   "no_shared": 7,
+   "miss_no_shared": {
+    "Qwen3.5-9B": 0,
+    "DeepSeek-V3.2": 0,
+    "Claude-Opus-5.5": 0,
+    "GPT-5.6-Sol": 0,
+    "JW-0.90": 7
+   }
+  },
+  "Arabic-Latin": {
+   "n": 258,
+   "shared_any_script": 255,
+   "latin_both": 204,
+   "no_shared": 3,
+   "miss_no_shared": {
+    "Qwen3.5-9B": 0,
+    "DeepSeek-V3.2": 0,
+    "Claude-Opus-5.5": 0,
+    "GPT-5.6-Sol": 0,
+    "JW-0.90": 3
+   }
+  },
+  "CJK-Latin": {
+   "n": 313,
+   "shared_any_script": 312,
+   "latin_both": 36,
+   "no_shared": 1,
+   "miss_no_shared": {
+    "Qwen3.5-9B": 0,
+    "DeepSeek-V3.2": 0,
+    "Claude-Opus-5.5": 0,
+    "GPT-5.6-Sol": 0,
+    "JW-0.90": 1
+   }
+  }
+ },
+ "other_script_main_pos": {
+  "Latin-Other": 10,
+  "Arabic-Arabic": 23,
+  "Cyrillic-Cyrillic": 33
+ },
+ "jw_fnr_latin_latin": [
+  297,
+  1897
+ ],
+ "jw_fnr_all": [
+  361,
+  2294
+ ],
+ "claude_reasoning_tokens": {
+  "mean": 2.08,
+  "share_gt0": 0.017,
+  "max": 329
+ }
+}
